@@ -15,6 +15,7 @@ import {
   Mail,
   Cloud,
   Loader2,
+  Box,
 } from 'lucide-react';
 
 export default function App() {
@@ -194,11 +195,11 @@ export default function App() {
         <div className="w-full max-w-md bg-white rounded-2xl shadow-xl p-8">
           <div className="flex items-center gap-3 mb-6">
             <div className="w-10 h-10 rounded-xl bg-teal-500 flex items-center justify-center font-bold text-white text-xl">
-              A
+              <Box size={20} />
             </div>
             <div>
-              <h1 className="font-bold text-slate-900 text-lg leading-tight">Piloto Finanzas</h1>
-              <p className="text-xs text-slate-500">Acceso seguro en la nube • Supabase</p>
+              <h1 className="font-bold text-slate-900 text-lg leading-tight">EmptyBox</h1>
+              <p className="text-xs text-slate-500">Acceso seguro a tu espacio en la nube</p>
             </div>
           </div>
 
@@ -288,10 +289,10 @@ export default function App() {
       <aside className="w-64 bg-slate-900 text-slate-200 hidden md:flex flex-col p-5">
         <div className="flex items-center gap-2 mb-8 px-2">
           <div className="w-9 h-9 rounded-lg bg-teal-500 flex items-center justify-center font-bold text-white text-lg">
-            A
+            <Box size={20} />
           </div>
           <div>
-            <h1 className="font-bold text-white leading-tight">Piloto Finanzas</h1>
+            <h1 className="font-bold text-white leading-tight">EmptyBox</h1>
             <span className="text-xs text-teal-400">SaaS en la Nube</span>
           </div>
         </div>
